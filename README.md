@@ -16,3 +16,6 @@
 - Email: pedro.conceicao.soares@escola.pr.gov.br
 - LinkedIn: [linkedin.com/in/pedro-capote-soares/](link)  
 - GitHub: [github.com/angelreaperthe](link)  
+
+
+<img align='center' src="https://github.com/angelreaperthe/angelreaperthe/blob/main/octocat-1796240541088.png" width="215">
